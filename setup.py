@@ -13,7 +13,7 @@ setup(
     description='HLA_spark_merge is designed for merging and annotating HLA SNP results of multiple samples to facilitate the further phenotype-association analysis.',
     author='zhoulin',
     author_email='270194248@qq.com',
-    url='https://github.com/zhoulin8908/HLA-spark-merge',
+    url='https://github.com/BioCodeZLin/hla_spark_merge',
     packages=find_packages(),
     package_dir={"hla_spark_merge":"hla_spark_merge"},
     package_data={
