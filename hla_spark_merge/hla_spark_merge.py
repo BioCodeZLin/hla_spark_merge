@@ -128,11 +128,9 @@ Examples:
     parser.add_argument('-o', '--output-dir', type=str, default="hla_spark_merging_results/",
                         help="Directory path for output. It will be auto-created if unexist.\ndefault='hla_spark_merging_results/'")
     parser.add_argument('-p','--prefix-name', type=str,default="multiple_samples",help="The prefix name for output files.\ndefault='multiple_samples'")
-    parser.add_argument('-l', '--step-list', type=str, default="1,2,3", help='''Run Steps:
+    parser.add_argument('-l', '--step-list', type=str, default="1,2", help='''Run Steps:
             1 : Samples' HLA SNP results integration
             2 : Genetic variants annotation
-            3 : Reference SNP cluster ID (rsID) annotation
-            default = 1,2,3
         ''')
     arguments = parser.parse_args()
     return arguments.__dict__
